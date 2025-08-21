@@ -1,4 +1,4 @@
-name: "bugs"
+name: "bug"
 description: "Non-release bug report"
 title: "bug/short-description"
 labels: [
